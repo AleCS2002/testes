@@ -1,0 +1,22 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Cache do Jupyter
+.ipynb_checkpoints/
+
+# Cache de testes
+.pytest_cache/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Bloquear a pasta com nome personalizado (terminada em -env)
+*-env/
+
+# Garantir o bloqueio do padrão antigo também
+.venv/meu-teste-env-estudos/
